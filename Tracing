@@ -1,0 +1,8 @@
+Tracing : intercepting and recording the execution of the code
+
+Tracing vs Logging : TBD
+
+Tracing breakdown:
+ 1. Data Sources
+ 2. Tools
+ 3. UI view
